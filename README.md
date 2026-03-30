@@ -1,7 +1,9 @@
 # 🐍 Résumé — Les Sous-Programmes en Python
 
 > Cours interactif sur les notions fondamentales des sous-programmes en Python (fonctions, procédures, paramètres, tableaux).
+
 > Public cible : les élèves des lycées tunisiens
+
 > Simulation : https://aminefr85.github.io/sous-programmes-python/
 
 ---
